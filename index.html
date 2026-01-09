@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Srijana's Birthday ✨</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- START SCREEN -->
+<div id="startScreen" class="screen active dreamy">
+  <div class="lights-container">
+    <div class="light"></div>
+    <div class="light"></div>
+    <div class="light"></div>
+    <div class="light"></div>
+    <div class="light"></div>
+  </div>
+
+  <h1 class="fadeText glow">Today is your special day ✨</h1>
+  <p class="sub">I have prepared something for you 🌸✨</p>
+
+  <div class="buttons">
+    <button onclick="startExperience()">Yes 💖</button>
+    <button onclick="noClick()">No 🙈</button>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="mainContent" class="screen dreamy">
+
+  <!-- DREAMY EFFECTS -->
+  <div class="fairy-lights"></div>
+  <div class="sparkles"></div>
+  <div class="hearts"></div>
+
+  <!-- BANNER -->
+  <img src="banner.png" class="banner glow" alt="Birthday Banner">
+
+  <h1 class="title glow">Happy Birthday Srijana 🎉</h1>
+
+  <img src="cake.png" class="cake" alt="Cake">
+
+  <p class="wish card">
+    Dear Srijana 🌸<br><br>
+    Wishing you a very happy birthday filled with calm smiles,
+    gentle moments and positive energy ✨  
+    May this new year bring clarity in thoughts, confidence in your path,
+    and joy in the little everyday things 💖  
+    Stay kind, stay strong, and keep growing beautifully 🤍  
+    May good health, peace and blessings always surround you 🌷
+  </p>
+
+  <button onclick="revealFinal()">Cut the Cake 🎂</button>
+
+  <div id="finalMessage" class="hidden">
+    <p class="finalText glow">
+      🎊 Happy Birthday once again, Srijana 🎊<br>
+      May your days ahead be bright, gentle and meaningful ✨<br>
+      Stay happy & blessed 😊💖
+    </p>
+  </div>
+
+  <audio id="bgMusic" src="music.mp3"></audio>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

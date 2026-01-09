@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Pacifico&display=swap');
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Dancing Script', cursive;
+  background: linear-gradient(120deg, #ffd6e8, #fff1f7, #ffffff);
+  background-size: 400% 400%;
+  animation: bgMove 14s ease infinite;
+  overflow: hidden;
+  color: #444;
+}
+
+/* SCREENS */
+.screen {
+  display: none;
+  height: 100vh;
+  width: 100vw;
+  text-align: center;
+  padding: 20px;
+}
+.screen.active {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* DREAMY UTILITIES */
+.glow { text-shadow: 0 0 14px rgba(255,122,162,0.65); }
+.card {
+  background: rgba(255,255,255,0.78);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 12px 35px rgba(255,122,162,.28);
+}
+
+/* START */
+.fadeText { font-size: 2.4rem; animation: fade 2s infinite alternate; }
+.sub { margin: 14px 0; font-size: 1.1rem; }
+
+/* BUTTONS */
+button {
+  padding: 12px 28px;
+  margin: 10px;
+  border: none;
+  border-radius: 30px;
+  background: #ff7aa2;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(255,122,162,.45);
+}
+
+/* BANNER */
+.banner {
+  width: 90%;
+  max-width: 420px;
+  margin: 12px auto;
+  animation: float 4s ease-in-out infinite;
+}
+
+/* TITLE */
+.title {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.9rem;
+  margin: 8px 0 10px;
+}
+
+/* CAKE */
+.cake {
+  width: 200px;
+  margin: 18px auto;
+  animation: bounce 2.5s infinite;
+}
+
+/* TEXT */
+.wish {
+  max-width: 560px;
+  font-size: 1.18rem;
+  line-height: 1.9;
+  letter-spacing: .45px;
+  margin-bottom: 18px;
+}
+.finalText { font-size: 1.3rem; margin-top: 18px; }
+
+.hidden { display:none; }
+
+/* LIGHTS */
+.lights-container {
+  position: relative;
+  width: 100%;
+  height: 40px;
+  margin-bottom: 20px;
+}
+.light {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ffe6a7;
+  box-shadow: 0 0 10px #ffe6a7, 0 0 20px #ffb3b3;
+  animation: flicker 2s infinite alternate;
+}
+.light:nth-child(1) { left: 10%; animation-delay: 0s; }
+.light:nth-child(2) { left: 30%; animation-delay: 0.5s; }
+.light:nth-child(3) { left: 50%; animation-delay: 1s; }
+.light:nth-child(4) { left: 70%; animation-delay: 1.5s; }
+.light:nth-child(5) { left: 90%; animation-delay: 2s; }
+
+@keyframes flicker { from { opacity: 0.3; transform: scale(0.8); } to { opacity: 1; transform: scale(1.2); } }
+
+/* HEARTS & SPARKLES */
+.hearts::before { content: "💗 💖 💕 💓 💞"; position: fixed; width: 100%; top: -15%; animation: fall 14s linear infinite; opacity: .75; }
+.sparkles::after { content: "✨ ✨ ✨ ✨"; position: fixed; width: 100%; top: -20%; animation: sparkle 18s linear infinite; opacity: .6; }
+.fairy-lights { position: fixed; top: 0; width: 100%; height: 60px; background: radial-gradient(circle, #ffe6a7 2px, transparent 3px) repeat-x; background-size: 40px 60px; animation: twinkle 3s infinite alternate; opacity: .8; }
+
+/* ANIMATIONS */
+@keyframes fade { from{opacity:.55} to{opacity:1} }
+@keyframes bounce { 50%{transform:translateY(-12px)} }
+@keyframes float { 50%{transform:translateY(-10px)} }
+@keyframes fall { to{top:115%} }
+@keyframes sparkle { to{top:120%} }
+@keyframes twinkle { from{opacity:.6} to{opacity:1} }
+@keyframes bgMove { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
